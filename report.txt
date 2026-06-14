@@ -1,0 +1,47 @@
+SKILLCRAFT TASK 3
+
+Project Title:
+HR Analytics Dashboard
+
+Objective:
+To analyze employee attrition patterns and workforce demographics using Power BI.
+
+Dataset:
+IBM HR Employee Attrition Dataset
+
+Tools Used:
+
+* Power BI Desktop
+
+KPIs:
+
+* Total Employees
+* Attrition Count
+* Average Age
+* Average Monthly Income
+
+Visualizations:
+
+* Attrition by Department
+* Attrition by Job Role
+* Attrition by Gender
+* Attrition by Age
+* Average Monthly Income by Department
+
+Filters:
+
+* Department
+* Gender
+* Job Role
+* Marital Status
+
+Key Insights:
+
+1. Research & Development department has the highest attrition.
+2. Certain job roles experience higher employee turnover.
+3. Attrition varies across different age groups.
+4. Employee attrition distribution differs by gender.
+5. Monthly income varies among departments.
+
+Outcome:
+Built an interactive HR Analytics Dashboard that helps understand employee attrition and workforce trends.
